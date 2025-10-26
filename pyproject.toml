@@ -1,0 +1,11 @@
+[project]
+name = "modal-workshop"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.120.0",
+    "modal>=1.2.1",
+    "openai>=2.6.1",
+]
